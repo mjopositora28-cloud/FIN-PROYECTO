@@ -1,0 +1,717 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260507222033YK9QKB</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260507222033SSWYGV</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>ECOMENSAJEROS: NUESESTRA GUÍA INTERACTIVA.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>MARÍA JOSÉ CRUZ HERRERA.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778172839365</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>28c8977f-b2ea-4c41-a0f8-787f150a4c29</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Página nueva</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página nueva</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778172864822-sj7e5b36v</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>ECOMENSAJEROS</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>ECOMENSAJEROS</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778172864822-sj7e5b36v</odePageId>
+      <odeBlockId>block-1778173110691-ndktpsp0q</odeBlockId>
+      <blockName>ECOMENSAJEROS: NUESETRA GUÍA INTERACTIVA.</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778172864822-sj7e5b36v</odePageId>
+          <odeBlockId>block-1778173110691-ndktpsp0q</odeBlockId>
+          <odeIdeviceId>idevice-1778173110687-clb03k6l3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/PRESENTACIÓN DEL PROYECTO.png" width="1024" height="768" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778173110687-clb03k6l3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/PRESENTACIÓN DEL PROYECTO.png\" width=\"1024\" height=\"768\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778172864822-sj7e5b36v</odePageId>
+      <odeBlockId>block-1778173154543-o0za9yjsi</odeBlockId>
+      <blockName>PRESENTACIÓN DE LA SdA.</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778172864822-sj7e5b36v</odePageId>
+          <odeBlockId>block-1778173154543-o0za9yjsi</odeBlockId>
+          <odeIdeviceId>idevice-1778173154541-w3plfgi1a</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¡Bienvenidos Ecomensajeros!</p>
+<p>En esta SdA que vamos a llevar a cabo, el alumnado dejara de ser un mero espectador para investigar los ecosistemas más cercanos de nuestra comunidad autónoma y transformar esa información en un producto digital y atractivo.</p>
+<p>El objetivo es que entiendan que la tecnología es una  ventana para mostrar al mundo lo aprendido y una herramienta fundamental para proteger el entorno natural.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778173154541-w3plfgi1a","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¡Bienvenidos Ecomensajeros!</p>\n<p>En esta SdA que vamos a llevar a cabo, el alumnado dejara de ser un mero espectador para investigar los ecosistemas más cercanos de nuestra comunidad autónoma y transformar esa información en un producto digital y atractivo.</p>\n<p>El objetivo es que entiendan que la tecnología es una  ventana para mostrar al mundo lo aprendido y una herramienta fundamental para proteger el entorno natural.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778172864822-sj7e5b36v</odePageId>
+      <odeBlockId>block-1778173684606-cm1csu5nc</odeBlockId>
+      <blockName>FICHA TÉCNICA.</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778172864822-sj7e5b36v</odePageId>
+          <odeBlockId>block-1778173684606-cm1csu5nc</odeBlockId>
+          <odeIdeviceId>idevice-1778173684602-5qoehqqmm</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/2.png" width="1024" height="768" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778173684602-5qoehqqmm","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/2.png\" width=\"1024\" height=\"768\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778172864822-sj7e5b36v</odePageId>
+      <odeBlockId>block-1778173746591-eqxyddhga</odeBlockId>
+      <blockName>¿QUÉ VAMOS A APRENDER?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778172864822-sj7e5b36v</odePageId>
+          <odeBlockId>block-1778173746591-eqxyddhga</odeBlockId>
+          <odeIdeviceId>idevice-1778173746588-uprlzp5f9</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Seleccionar y sintetizar información sobre flora, fauna y conservación.</p>
+<p>Utilizar Canva para comunicar ideas de forma visual.</p>
+<p>Trabajar de forma cooperativa y respetuosa.</p>
+<p>Crear una infografía interactiva con código QR para una exposición virtual en el colegio.</p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778173746588-uprlzp5f9","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Seleccionar y sintetizar información sobre flora, fauna y conservación.</p>\n<p>Utilizar Canva para comunicar ideas de forma visual.</p>\n<p>Trabajar de forma cooperativa y respetuosa.</p>\n<p>Crear una infografía interactiva con código QR para una exposición virtual en el colegio.</p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778172864822-sj7e5b36v</odePageId>
+      <odeBlockId>block-1778173878559-3xdgne5w5</odeBlockId>
+      <blockName>NUESTRA IDENTIDAD Y SEGURIDAD DIGITAL.</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>4</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778172864822-sj7e5b36v</odePageId>
+          <odeBlockId>block-1778173878559-3xdgne5w5</odeBlockId>
+          <odeIdeviceId>idevice-1778173878556-zom8q2a8a</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Para ser un buen Ecomensajero, primero debemos de saber navegar seguros.</p>
+<p><a href="{{context_path}}/content/resources/GUIA DEL ECOMENSAJERO SEGURO.pdf" title="GUIA DEL ECOMENSAJERO SEGURO.pdf">{{context_path}}/content/resources/GUIA DEL ECOMENSAJERO SEGURO.pdf</a><img src="{{context_path}}/content/resources/GUIA DEL ECOMENSAJERO SEGURO.pdf" alt="" /></p>
+<p><img src="{{context_path}}/content/resources/GUIA DEL ECOMENSAJERO SEGURO.pdf" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778173878556-zom8q2a8a","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Para ser un buen Ecomensajero, primero debemos de saber navegar seguros.</p>\n<p><a href=\"{{context_path}}/content/resources/GUIA DEL ECOMENSAJERO SEGURO.pdf\" title=\"GUIA DEL ECOMENSAJERO SEGURO.pdf\">{{context_path}}/content/resources/GUIA DEL ECOMENSAJERO SEGURO.pdf</a><img src=\"{{context_path}}/content/resources/GUIA DEL ECOMENSAJERO SEGURO.pdf\" alt=\"\" /></p>\n<p><img src=\"{{context_path}}/content/resources/GUIA DEL ECOMENSAJERO SEGURO.pdf\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778172864822-sj7e5b36v</odePageId>
+      <odeBlockId>block-1778174174856-b1cicwp55</odeBlockId>
+      <blockName>NUESETRA MISIÓN: LA INFOGRAFÍA INTERACTIVA.</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>5</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778172864822-sj7e5b36v</odePageId>
+          <odeBlockId>block-1778174174856-b1cicwp55</odeBlockId>
+          <odeIdeviceId>idevice-1778174174854-738vk7zp1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>El producto</strong>: cada equipo de Ecomensajeros diseñará una infografía interactiva sobre un ecosistema andaluz.</p>
+<p><strong>El objetivo</strong>: sintetizar toda la información que habéis investigado en un formato visual que sea atractivo y fácil de entender para los demás.</p>
+<p><strong>El toque mágico</strong>: no será un simple dibujo: vuestra infografía tendrá elementos interactivos y un código QR para que cualquier persona pueda ver vuestro trabajo desde su móvil.</p>
+<p><strong>Canva</strong>: es nuestra herramienta de diseño. Nos permite mezclar textos, fotos de animales, iconos de plantas y videos de un solo lugar de forma muy creativa. Al estar en la nube, podéis trabajar en equipo desde los portátiles del colegio.</p>
+<p><strong>Generador de códigos QR</strong>: con él, daremos el salto del mundo digital al mundo físico, pegando vuestros trabajos por el centro para que toda la comunidad educativa los disfrute.</p>
+<p>Hemos elegido estas herramientas porque ofrecen diseños claros y diferentes tipologías de letras, facilitando así la lectura. Además, el código QR, permite que cualquier persona, sin importar como acceda a la información, pueda disfrutar de vuestro conocimiento.</p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778174174854-738vk7zp1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>El producto</strong>: cada equipo de Ecomensajeros diseñará una infografía interactiva sobre un ecosistema andaluz.</p>\n<p><strong>El objetivo</strong>: sintetizar toda la información que habéis investigado en un formato visual que sea atractivo y fácil de entender para los demás.</p>\n<p><strong>El toque mágico</strong>: no será un simple dibujo: vuestra infografía tendrá elementos interactivos y un código QR para que cualquier persona pueda ver vuestro trabajo desde su móvil.</p>\n<p><strong>Canva</strong>: es nuestra herramienta de diseño. Nos permite mezclar textos, fotos de animales, iconos de plantas y videos de un solo lugar de forma muy creativa. Al estar en la nube, podéis trabajar en equipo desde los portátiles del colegio.</p>\n<p><strong>Generador de códigos QR</strong>: con él, daremos el salto del mundo digital al mundo físico, pegando vuestros trabajos por el centro para que toda la comunidad educativa los disfrute.</p>\n<p>Hemos elegido estas herramientas porque ofrecen diseños claros y diferentes tipologías de letras, facilitando así la lectura. Además, el código QR, permite que cualquier persona, sin importar como acceda a la información, pueda disfrutar de vuestro conocimiento.</p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778172864822-sj7e5b36v</odePageId>
+      <odeBlockId>block-1778174627641-16i7bwww3</odeBlockId>
+      <blockName>NUESESTRA BIBLIOTECA DIGITAL.</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>6</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778172864822-sj7e5b36v</odePageId>
+          <odeBlockId>block-1778174627641-16i7bwww3</odeBlockId>
+          <odeIdeviceId>idevice-1778174627638-mx0j3fm07</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Ecomensajeros</strong>: Aquí tenéis vuestro muro de investigación. He seleccionado los mejores videos, fotos y artículos sobre ecosistemas andaluces para que realicéis unas excelentes infografías.</p>
+<p><a href="{{context_path}}/content/resources/PADLET.pdf" title="PADLET.pdf">{{context_path}}/content/resources/PADLET.pdf</a></p>
+<p>Padlet permite una navegación sencilla y visual, ideal para que el alumnado de 4º identifique rápidamente la información relevante.</p>
+<p><strong>Espacio Docente</strong>: en mi espacio como docente, he utilizado la herramienta Symbaloo, me facilita tener todas las herramientas a un solo clic, optimizando el tiempo en el aula.</p>
+<p><a href="{{context_path}}/content/resources/Symbaloo.pdf" title="Symbaloo.pdf">{{context_path}}/content/resources/Symbaloo.pdf</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778174627638-mx0j3fm07","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Ecomensajeros</strong>: Aquí tenéis vuestro muro de investigación. He seleccionado los mejores videos, fotos y artículos sobre ecosistemas andaluces para que realicéis unas excelentes infografías.</p>\n<p><a href=\"{{context_path}}/content/resources/PADLET.pdf\" title=\"PADLET.pdf\">{{context_path}}/content/resources/PADLET.pdf</a></p>\n<p>Padlet permite una navegación sencilla y visual, ideal para que el alumnado de 4º identifique rápidamente la información relevante.</p>\n<p><strong>Espacio Docente</strong>: en mi espacio como docente, he utilizado la herramienta Symbaloo, me facilita tener todas las herramientas a un solo clic, optimizando el tiempo en el aula.</p>\n<p><a href=\"{{context_path}}/content/resources/Symbaloo.pdf\" title=\"Symbaloo.pdf\">{{context_path}}/content/resources/Symbaloo.pdf</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778172864822-sj7e5b36v</odePageId>
+      <odeBlockId>block-1778174940619-gguvxtn76</odeBlockId>
+      <blockName>¿CÚANDO LO HACEMOS?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>7</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778172864822-sj7e5b36v</odePageId>
+          <odeBlockId>block-1778174940619-gguvxtn76</odeBlockId>
+          <odeIdeviceId>idevice-1778174940617-1miz4qv15</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Línea del tiempo Ecomensajeros Andaluces..png" width="1280" height="905" alt="" /></p>
+<p>La línea del tiempo de la SdA: Ecomensajeros Andaluces esta divida en 4 fases y 6 sesiones: </p>
+<p><strong>Fase 1</strong>: Investigación (Sesiones 1-2).</p>
+<p>Tarea: Selección del Ecosistema Andaluz (Doñana, Sierra Nevada, Marismas... y búsqueda de información crítica.</p>
+<p>Agrupamiento: grupos cooperativos de 4 personas: portavoz, secretario, coordinador y controlador. </p>
+<p>Herramientas: buscadores seguros y conexión a internet.</p>
+<p><strong>Fase 2</strong>: Diseño en Canva. (Sesiones 3-4).</p>
+<p>Tarea: Volcar la información en una plantilla de Canva, síntesis de texto, elección de iconos y carga de imágenes/vídeos.</p>
+<p>Estrategia digital: Uso responsable de imágenes con licencias Creative Commons.</p>
+<p>Espacio: Aula con portátiles.</p>
+<p><strong>Fase 3</strong>: Interactividad y código QR. (Sesión 5).</p>
+<p>Tarea: Finalizar el diseño e instalar enlaces interactivos. Generar el código QR que enlace al producto final.</p>
+<p>Gestión de la incertidumbre: Aplicaremos un plan B en caso de fallo de la red (descarga del diseño en PDF para visualización offline).</p>
+<p>Agrupamiento: Parejas de revisión (un grupo revisa el trabajo del otro).</p>
+<p><strong>Fase 4</strong>: Difusión y exposición. (Sesión 6).</p>
+<p>Tarea: Impresión de carteles y colocación en puntos estratégicos del centro con una breve presentación oral.</p>
+<p>Producto final: <strong>Ruta de los Ecosistemas</strong> en los pasillos del centro para toda la comunidad educativa.</p>
+<p>Recursos: Dispositivos móviles para escanear los QR y comprobar el funcionamiento.</p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778174940617-1miz4qv15","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Línea del tiempo Ecomensajeros Andaluces..png\" width=\"1280\" height=\"905\" alt=\"\" /></p>\n<p>La línea del tiempo de la SdA: Ecomensajeros Andaluces esta divida en 4 fases y 6 sesiones: </p>\n<p><strong>Fase 1</strong>: Investigación (Sesiones 1-2).</p>\n<p>Tarea: Selección del Ecosistema Andaluz (Doñana, Sierra Nevada, Marismas... y búsqueda de información crítica.</p>\n<p>Agrupamiento: grupos cooperativos de 4 personas: portavoz, secretario, coordinador y controlador. </p>\n<p>Herramientas: buscadores seguros y conexión a internet.</p>\n<p><strong>Fase 2</strong>: Diseño en Canva. (Sesiones 3-4).</p>\n<p>Tarea: Volcar la información en una plantilla de Canva, síntesis de texto, elección de iconos y carga de imágenes/vídeos.</p>\n<p>Estrategia digital: Uso responsable de imágenes con licencias Creative Commons.</p>\n<p>Espacio: Aula con portátiles.</p>\n<p><strong>Fase 3</strong>: Interactividad y código QR. (Sesión 5).</p>\n<p>Tarea: Finalizar el diseño e instalar enlaces interactivos. Generar el código QR que enlace al producto final.</p>\n<p>Gestión de la incertidumbre: Aplicaremos un plan B en caso de fallo de la red (descarga del diseño en PDF para visualización offline).</p>\n<p>Agrupamiento: Parejas de revisión (un grupo revisa el trabajo del otro).</p>\n<p><strong>Fase 4</strong>: Difusión y exposición. (Sesión 6).</p>\n<p>Tarea: Impresión de carteles y colocación en puntos estratégicos del centro con una breve presentación oral.</p>\n<p>Producto final: <strong>Ruta de los Ecosistemas</strong> en los pasillos del centro para toda la comunidad educativa.</p>\n<p>Recursos: Dispositivos móviles para escanear los QR y comprobar el funcionamiento.</p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778172864822-sj7e5b36v</odePageId>
+      <odeBlockId>block-1778175735299-u1u0625w9</odeBlockId>
+      <blockName>¿CÓMO MEDIREMOS NUESTRO ÉXITO?.</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>8</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778172864822-sj7e5b36v</odePageId>
+          <odeBlockId>block-1778175735299-u1u0625w9</odeBlockId>
+          <odeIdeviceId>idevice-1778175735296-5hmemkuij</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En esta sección, relacionamos lo que hacemos en clase con lo que debemos aprender (Criterios de Evaluación).</p>
+<p><a href="{{context_path}}/content/resources/Copia de 6.1. Asociamos tareas a Criterios de evaluación_.pdf" title="Copia de 6.1. Asociamos tareas a Criterios de evaluación_.pdf">{{context_path}}/content/resources/Copia de 6.1. Asociamos tareas a Criterios de evaluación_.pdf</a></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778175735296-5hmemkuij","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En esta sección, relacionamos lo que hacemos en clase con lo que debemos aprender (Criterios de Evaluación).</p>\n<p><a href=\"{{context_path}}/content/resources/Copia de 6.1. Asociamos tareas a Criterios de evaluación_.pdf\" title=\"Copia de 6.1. Asociamos tareas a Criterios de evaluación_.pdf\">{{context_path}}/content/resources/Copia de 6.1. Asociamos tareas a Criterios de evaluación_.pdf</a></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778172864822-sj7e5b36v</odePageId>
+      <odeBlockId>block-1778175963501-kdz35codr</odeBlockId>
+      <blockName>MIS HERRAMIENTAS DE EVALUACIÓN.</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>9</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778172864822-sj7e5b36v</odePageId>
+          <odeBlockId>block-1778175963501-kdz35codr</odeBlockId>
+          <odeIdeviceId>idevice-1778175963498-tfvfwahqb</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Esta SdA utiliza tres mecanismos para obtener una imagen real del aprendizaje:</p>
+<p><strong>autoevaluación/coevaluación, evaluación docente y observación directa.</strong></p>
+<p><strong>1. Diana de Evaluación (Autoevaluación/coevaluación).</strong></p>
+<p>Se aplica en la sesión 5 para evaluar la capacidad de trabajo colaborativo y respeto.</p>
+<p>Netiqueta: desde mensajes neutros (Nivel 1) hasta liderazgo positivo y motivador (Nivel 4).</p>
+<p>Colaboración: desde trabajo individual (Nivel 1) hasta facilitar el trabajo de los demás (Nivel 4).</p>
+<p>Respeto a la Autoría. Desde no citar fuentes (Nivel 1) hasta la atribución perfecta de recursos.</p>
+<p><strong>2. Rúbrica Analítica</strong> en la Sesión 6 para evaluar la calidad técnica de la Infografía y el Código QR.</p>
+<p><a href="{{context_path}}/content/resources/INSTRUMENTOS DE EVALUACIÓN SdA Ecomensajeros Andaluces. Tarea módulo 8.pdf" title="INSTRUMENTOS DE EVALUACIÓN SdA Ecomensajeros Andaluces. Tarea módulo 8.pdf">{{context_path}}/content/resources/INSTRUMENTOS DE EVALUACIÓN SdA Ecomensajeros Andaluces. Tarea módulo 8.pdf</a></p>
+<p><strong>3. Registro de Observación.</strong></p>
+<p>Durante las sesiones 3 a 5, se utiliza una App para anotar evidencias de respeto y resolución técnicos de forma cualitativa.</p>
+<p>Para garantizar que nada detenga nuestro aprendizaje, aplicaremos estos tres niveles: </p>
+<p><strong>1. Ayudante TIC</strong>: un alumno experto por equipo para ayudar a sus compañeros.</p>
+<p><strong>2. Plan B</strong> (analógico) por si falla internet.</p>
+<p><strong>3. Banco de recursos local</strong>: tutoriales y materiales descargados previamente en los equipos.</p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778175963498-tfvfwahqb","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Esta SdA utiliza tres mecanismos para obtener una imagen real del aprendizaje:</p>\n<p><strong>autoevaluación/coevaluación, evaluación docente y observación directa.</strong></p>\n<p><strong>1. Diana de Evaluación (Autoevaluación/coevaluación).</strong></p>\n<p>Se aplica en la sesión 5 para evaluar la capacidad de trabajo colaborativo y respeto.</p>\n<p>Netiqueta: desde mensajes neutros (Nivel 1) hasta liderazgo positivo y motivador (Nivel 4).</p>\n<p>Colaboración: desde trabajo individual (Nivel 1) hasta facilitar el trabajo de los demás (Nivel 4).</p>\n<p>Respeto a la Autoría. Desde no citar fuentes (Nivel 1) hasta la atribución perfecta de recursos.</p>\n<p><strong>2. Rúbrica Analítica</strong> en la Sesión 6 para evaluar la calidad técnica de la Infografía y el Código QR.</p>\n<p><a href=\"{{context_path}}/content/resources/INSTRUMENTOS DE EVALUACIÓN SdA Ecomensajeros Andaluces. Tarea módulo 8.pdf\" title=\"INSTRUMENTOS DE EVALUACIÓN SdA Ecomensajeros Andaluces. Tarea módulo 8.pdf\">{{context_path}}/content/resources/INSTRUMENTOS DE EVALUACIÓN SdA Ecomensajeros Andaluces. Tarea módulo 8.pdf</a></p>\n<p><strong>3. Registro de Observación.</strong></p>\n<p>Durante las sesiones 3 a 5, se utiliza una App para anotar evidencias de respeto y resolución técnicos de forma cualitativa.</p>\n<p>Para garantizar que nada detenga nuestro aprendizaje, aplicaremos estos tres niveles: </p>\n<p><strong>1. Ayudante TIC</strong>: un alumno experto por equipo para ayudar a sus compañeros.</p>\n<p><strong>2. Plan B</strong> (analógico) por si falla internet.</p>\n<p><strong>3. Banco de recursos local</strong>: tutoriales y materiales descargados previamente en los equipos.</p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778172864822-sj7e5b36v</odePageId>
+      <odeBlockId>block-1778177287629-jvvw6fqjc</odeBlockId>
+      <blockName>GUÍA DIDÁCTICA.</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>10</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778172864822-sj7e5b36v</odePageId>
+          <odeBlockId>block-1778177287629-jvvw6fqjc</odeBlockId>
+          <odeIdeviceId>idevice-1778177287625-u0voh4zec</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>1. INTRODUCCIÓN Y CONTEXTUALIZACIÓN</strong>.</p>
+<p>Esta SdA titulada <strong>"Ecomensajeros Andaluces" </strong>esta diseñada para el alumnado de 4º de Primaria dentro del área de Conocimiento del Medio. El objetivo central es que el alumnado investigue los ecosistemas de nuestra comunidad y los divulgue mediante un producto digital interactivo: <strong>Infografía en Canva y Código QR</strong>. </p>
+<p><strong>2. RELACIÓN DE TAREAS Y CRITERIOS DE EVALUACIÓN</strong>.</p>
+<p>Para la implementación de este proyecto, se han vinculado las actividades con los siguientes criterios de evaluación.</p>
+<p>La actividad/tarea de investigadores del ecosistema: búsqueda en webs sobre la flora y la fauna, se ha vinculado con el criterio CE. 2.1. Buscar, seleccionar y contrastar información de diferentes fuentes.</p>
+<p>La actividad/tarea de taller de diseño Ecomensajero: creación de la infografía en Canva se han vinculado con el criterio CE. 3.3. crear productos sencillos utilizando herramientas digitales de forma segura y responsable.</p>
+<p>Revisión y Netiqueta: verificación del respeto a la autoría y el uso de mensajes positivos se ha vinculado con el criterio CE.3.1. utilizar herramientas o plataformas para comunicarse y trabajar de manera colaborativa.</p>
+<p>Lanzamiento del QR: generación del código y montaje del panel informativo se ha vinculado con el criterio CE. 3.3. fomentando el uso sostenible de las herramientas digitales.</p>
+<p><strong>3. METODLOGÍA Y ATENCIÓN A LA DIVERSIDAD (DUA)</strong>.</p>
+<p>Para asegurar que todo el alumnado alcance los objetivos, se proponen las siguientes pautas:</p>
+<p>- Gestión de la Incertidumbre Digital: </p>
+<p>Se establece un protocolo de tres niveles para resolver problemas técnicos: <strong>la figura del ayudante TIC, un plan B y un banco de recursos</strong>. </p>
+<p>-<strong> Evaluación formativa</strong>: </p>
+<p>El proceso no busca solo una nota, sino entender como aprende cada alumno mediante el uso combinado de una <strong>Diana de Evaluación</strong> (autoevaluación) y una <strong>Rúbrica</strong> de producto final.</p>
+<p><strong>4. RECOMENDACIONES PARA EL DOCENTE: </strong></p>
+<p>-<strong> Rol facilitador</strong>: el docente debe actuar como guía, permitiendo que el alumnado gane autonomía y cuidando la calidad del contenido y la creatividad.</p>
+<p>-<strong> Seguridad</strong>: Es fundamental realizar la sesión sobre protección de datos antes de iniciar el trabajo en la nube para gestionar correctamente la identidad del alumnado.</p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778177287625-u0voh4zec","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>1. INTRODUCCIÓN Y CONTEXTUALIZACIÓN</strong>.</p>\n<p>Esta SdA titulada <strong>\"Ecomensajeros Andaluces\" </strong>esta diseñada para el alumnado de 4º de Primaria dentro del área de Conocimiento del Medio. El objetivo central es que el alumnado investigue los ecosistemas de nuestra comunidad y los divulgue mediante un producto digital interactivo: <strong>Infografía en Canva y Código QR</strong>. </p>\n<p><strong>2. RELACIÓN DE TAREAS Y CRITERIOS DE EVALUACIÓN</strong>.</p>\n<p>Para la implementación de este proyecto, se han vinculado las actividades con los siguientes criterios de evaluación.</p>\n<p>La actividad/tarea de investigadores del ecosistema: búsqueda en webs sobre la flora y la fauna, se ha vinculado con el criterio CE. 2.1. Buscar, seleccionar y contrastar información de diferentes fuentes.</p>\n<p>La actividad/tarea de taller de diseño Ecomensajero: creación de la infografía en Canva se han vinculado con el criterio CE. 3.3. crear productos sencillos utilizando herramientas digitales de forma segura y responsable.</p>\n<p>Revisión y Netiqueta: verificación del respeto a la autoría y el uso de mensajes positivos se ha vinculado con el criterio CE.3.1. utilizar herramientas o plataformas para comunicarse y trabajar de manera colaborativa.</p>\n<p>Lanzamiento del QR: generación del código y montaje del panel informativo se ha vinculado con el criterio CE. 3.3. fomentando el uso sostenible de las herramientas digitales.</p>\n<p><strong>3. METODLOGÍA Y ATENCIÓN A LA DIVERSIDAD (DUA)</strong>.</p>\n<p>Para asegurar que todo el alumnado alcance los objetivos, se proponen las siguientes pautas:</p>\n<p>- Gestión de la Incertidumbre Digital: </p>\n<p>Se establece un protocolo de tres niveles para resolver problemas técnicos: <strong>la figura del ayudante TIC, un plan B y un banco de recursos</strong>. </p>\n<p>-<strong> Evaluación formativa</strong>: </p>\n<p>El proceso no busca solo una nota, sino entender como aprende cada alumno mediante el uso combinado de una <strong>Diana de Evaluación</strong> (autoevaluación) y una <strong>Rúbrica</strong> de producto final.</p>\n<p><strong>4. RECOMENDACIONES PARA EL DOCENTE: </strong></p>\n<p>-<strong> Rol facilitador</strong>: el docente debe actuar como guía, permitiendo que el alumnado gane autonomía y cuidando la calidad del contenido y la creatividad.</p>\n<p>-<strong> Seguridad</strong>: Es fundamental realizar la sesión sobre protección de datos antes de iniciar el trabajo en la nube para gestionar correctamente la identidad del alumnado.</p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778172864822-sj7e5b36v</odePageId>
+      <odeBlockId>block-1778178697588-i1nozqrgv</odeBlockId>
+      <blockName>CREDITOS Y DESCARGA.</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>11</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778172864822-sj7e5b36v</odePageId>
+          <odeBlockId>block-1778178697588-i1nozqrgv</odeBlockId>
+          <odeIdeviceId>idevice-1778178697584-makvhsjb7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>AUTORÍA Y LICENCIA: </p>
+<p>Proyecto: Ecomensajeros Andaluces.</p>
+<p>Autora: María José Cruz Herrera.</p>
+<p>Licencia: Este material se publica bajo la licencia CC BY- SA 4.0. Esto significa que puedes compartir, copiar y redistribuir el material en cualquier medio o formato, siempre que se reconozca la autoría y se mantenga la misma licencia.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778178697584-makvhsjb7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>AUTORÍA Y LICENCIA: </p>\n<p>Proyecto: Ecomensajeros Andaluces.</p>\n<p>Autora: María José Cruz Herrera.</p>\n<p>Licencia: Este material se publica bajo la licencia CC BY- SA 4.0. Esto significa que puedes compartir, copiar y redistribuir el material en cualquier medio o formato, siempre que se reconozca la autoría y se mantenga la misma licencia.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
